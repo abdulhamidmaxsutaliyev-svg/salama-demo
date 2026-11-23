@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="uz" class="no-js">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Salama — Markaziy Osiyo, O'rta yer dengizi va Marokash oshxonasi</title>
+    <meta name="description" content="Salama: Toshkentdagi restoran. Markaziy Osiyo, O'rta yer dengizi va Marokash taomlari, terrasa, karaoke zal va banketlar.">
+
+    <!-- Shriftlar (Google Fonts) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500;1,9..144,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Bizning dizayn faylimiz -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- Telegram Mini App kutubxonasi (sayt bot ichida ochilganda kerak) -->
+    <script src="https://telegram.org/js/telegram-web-app.js"></script>
+</head>
+<body>
+
+    <!-- ===== SARLAVHA VA MENYU ===== -->
+    <header class="header" id="header">
+        <div class="container header__inner">
+            <a href="index.html" class="logo">salama<span>.</span></a>
+
+            <nav class="nav" id="nav">
+                <a href="index.html" class="nav__link active">Bosh sahifa</a>
+                <a href="menu.html" class="nav__link">Menyu</a>
+                <a href="about.html" class="nav__link">Biz haqimizda</a>
+                <a href="contact.html" class="nav__link">Aloqa</a>
+                <a href="reservation.html" class="btn btn--primary btn--sm">Stol band qilish</a>
+            </nav>
+
+            <button class="burger" id="burger" aria-label="Menyuni ochish" aria-expanded="false">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <!-- ===== 1. KIRISH (HERO) ===== -->
+        <section class="hero">
+            <div class="container hero__grid">
+                <div>
+                    <span class="tag">🌿 Uch xil oshxona, bitta dasturxon</span>
+                    <h1 class="hero__title">Sayohat <span>dasturxondan</span> boshlanadi</h1>
+                    <p class="hero__text">Samarqand ziravorlari, O'rta yer dengizi quyoshi va Marokash ohanglari. Do'stlar, oila va yaqinlar bilan uzoq suhbatlar uchun yaratilgan joy.</p>
+
+                    <div class="hero__buttons">
+                        <a href="reservation.html" class="btn btn--primary">Stol band qilish →</a>
+                        <a href="menu.html" class="btn btn--ghost">Menyuni ko'rish</a>
+                    </div>
+
+                    <div class="hero__stats">
+                        <div class="hero__stat">
+                            <strong>11:00–00:00</strong>
+                            <span>har kuni ochiq</span>
+                        </div>
+                        <div class="hero__stat">
+                            <strong>70+</strong>
+                            <span>taom va ichimlik</span>
+                        </div>
+                        <div class="hero__stat">
+                            <strong>3</strong>
+                            <span>zal va terrasa</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="hero__visual">
+                    <img class="hero__image"
+                         src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=900&q=75&auto=format&fit=crop"
+                         alt="Restoranda chiroyli bezatilgan taom" width="900" height="1035">
+
+                    <div class="float-card float-card--1">
+                        <img src="https://images.unsplash.com/photo-1600891964092-4316c288032e?w=120&q=70&auto=format&fit=crop" alt="" width="52" height="52">
+                        <div>
+                            <strong>Oshpaz tavsiyasi</strong>
+                            <small>Grilda mol go'shti</small>
+                        </div>
+                    </div>
+
+                    <div class="float-card float-card--2">
+                        <div class="float-card__icon">🎉</div>
+                        <div>
+                            <strong>Tug'ilgan kun?</strong>
+                            <small>Maxsus taklif bor</small>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== 2. TOIFALAR ===== -->
+        <section class="section section--white">
+            <div class="container">
+                <div class="section__head reveal">
+                    <span class="tag">Menyu</span>
+                    <h2 class="section__title">Bugun nima <span>tatib ko'ramiz?</span></h2>
+                </div>
+                <div class="categories">
+                    <a href="menu.html" class="category reveal">
+                        <div class="category__icon">🥗</div>
+                        <h3>Salatlar</h3>
+                        <p>Yangi va yengil</p>
+                    </a>
+                    <a href="menu.html" class="category reveal">
+                        <div class="category__icon">🍖</div>
+                        <h3>Issiq taomlar</h3>
+                        <p>Go'sht, baliq, tajin</p>
+                    </a>
+                    <a href="menu.html" class="category reveal">
+                        <div class="category__icon">🍰</div>
+                        <h3>Desertlar</h3>
+                        <p>Shirin yakun</p>
+                    </a>
+                    <a href="menu.html" class="category reveal">
+                        <div class="category__icon">🍹</div>
+                        <h3>Ichimliklar</h3>
+                        <p>Choy, limonad, kokteyl</p>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== 3. MASHHUR TAOMLAR ===== -->
+        <section class="section">
+            <div class="container">
+                <div class="section__head reveal">
+                    <span class="tag">⭐ Eng ko'p buyurtma qilinadi</span>
+                    <h2 class="section__title">Mehmonlarimiz <span>sevgan</span> taomlar</h2>
+                    <p>Har biri buyurtmadan keyin, yangi mahsulotlardan tayyorlanadi.</p>
+                </div>
+
+                <div class="dishes">
+                    <article class="dish reveal">
+                        <div class="dish__image">
+                            <img src="https://images.unsplash.com/photo-1600891964092-4316c288032e?w=600&q=75&auto=format&fit=crop" alt="Grilda mol go'shti" loading="lazy" width="600" height="450">
+                            <span class="dish__badge">Xit</span>
+                        </div>
+                        <div class="dish__body">
+                            <h3>Grilda mol go'shti</h3>
+                            <p>Ko'mirda pishirilgan steyk, kartoshka fri va ko'katlar.</p>
+                            <div class="dish__footer">
+                                <span class="dish__price">189 000 so'm</span>
+                                <span class="dish__rating">🔥 Ko'mirda</span>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="dish reveal">
+                        <div class="dish__image">
+                            <img src="https://images.unsplash.com/photo-1467003909585-2f8a72700288?w=600&q=75&auto=format&fit=crop" alt="Pishirilgan losos" loading="lazy" width="600" height="450">
+                        </div>
+                        <div class="dish__body">
+                            <h3>Losos, O'rta yer uslubida</h3>
+                            <p>Zaytun moyi, limon va sabzavotlar bilan pishirilgan losos.</p>
+                            <div class="dish__footer">
+                                <span class="dish__price">168 000 so'm</span>
+                                <span class="dish__rating">🇬🇷 O'rta yer</span>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="dish reveal">
+                        <div class="dish__image">
+                            <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=600&q=75&auto=format&fit=crop" alt="Sabzavotli salat" loading="lazy" width="600" height="450">
+                            <span class="dish__badge dish__badge--green">Vegetarian</span>
+                        </div>
+                        <div class="dish__body">
+                            <h3>Marokash salati</h3>
+                            <p>Kuskus, avokado, no'xat, yangi sabzavotlar va ziravorli sous.</p>
+                            <div class="dish__footer">
+                                <span class="dish__price">72 000 so'm</span>
+                                <span class="dish__rating">🇲🇦 Marokash</span>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="dish reveal">
+                        <div class="dish__image">
+                            <img src="https://images.unsplash.com/photo-1571877227200-a0d98ea607e9?w=600&q=75&auto=format&fit=crop" alt="Tiramisu" loading="lazy" width="600" height="450">
+                        </div>
+                        <div class="dish__body">
+                            <h3>Tiramisu</h3>
+                            <p>Maskarpone, espresso va kakao. Italyancha klassika.</p>
+                            <div class="dish__footer">
+                                <span class="dish__price">58 000 so'm</span>
+                                <span class="dish__rating">🇮🇹 Italiya</span>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="center">
+                    <a href="menu.html" class="btn btn--primary">To'liq menyuni ko'rish →</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== 4. BIZ HAQIMIZDA ===== -->
+        <section class="section section--white">
+            <div class="container split">
+                <div class="collage reveal">
+                    <img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=700&q=75&auto=format&fit=crop" alt="Yorug' restoran zali" loading="lazy">
+                    <img src="https://images.unsplash.com/photo-1577219491135-ce391730fb2c?w=500&q=75&auto=format&fit=crop" alt="Oshpaz taom tayyorlamoqda" loading="lazy">
+                    <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=500&q=75&auto=format&fit=crop" alt="Taomlar" loading="lazy">
+                </div>
+                <div class="split__text reveal">
+                    <span class="tag">Bizning hikoya</span>
+                    <h2 class="section__title">Uch qirg'oq <span>uchrashadigan</span> joy</h2>
+                    <p>Salama'da Markaziy Osiyo dashtlarining mehmondo'stligi, O'rta yer dengizining yengil hayot ritmi va Marokash bozorlarining rang-barangligi bir dasturxonda jamlangan.</p>
+                    <ul class="checklist">
+                        <li>Har kuni yangi, mahalliy mahsulotlar</li>
+                        <li>Qum va zaytun ranglaridagi arkali interyer</li>
+                        <li>Yozgi terrasa va alohida karaoke zal</li>
+                    </ul>
+                    <a href="about.html" class="btn btn--ghost">Batafsil</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== 5. ZALLAR ===== -->
+        <section class="section">
+            <div class="container">
+                <div class="section__head reveal">
+                    <span class="tag">Makon</span>
+                    <h2 class="section__title">Har bir kayfiyatga <span>o'z zali</span></h2>
+                    <p>Romantik kechki ovqatdan tortib katta to'ygacha.</p>
+                </div>
+                <div class="halls">
+                    <article class="hall reveal">
+                        <div class="hall__image">
+                            <img src="https://images.unsplash.com/photo-1600565193348-f74bd3c7ccdf?w=600&q=75&auto=format&fit=crop" alt="Asosiy zal" loading="lazy">
+                            <span class="hall__seats">120 o'rin</span>
+                        </div>
+                        <h3>Asosiy zal</h3>
+                        <p>Keng va yorug', janubiy Yevropa uslubida. To'y va korporativlar uchun ideal.</p>
+                    </article>
+                    <article class="hall reveal">
+                        <div class="hall__image">
+                            <img src="https://images.unsplash.com/photo-1559339352-11d035aa65de?w=600&q=75&auto=format&fit=crop" alt="Yozgi terrasa" loading="lazy">
+                            <span class="hall__seats">80 o'rin</span>
+                        </div>
+                        <h3>Yozgi terrasa</h3>
+                        <p>Ochiq havoda, kechki chiroqlar ostida. Quyosh bu yerda uzoqroq qoladi.</p>
+                    </article>
+                    <article class="hall reveal">
+                        <div class="hall__image">
+                            <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=600&q=75&auto=format&fit=crop" alt="Karaoke zal" loading="lazy">
+                            <span class="hall__seats">60 o'rin</span>
+                        </div>
+                        <h3>Karaoke zal</h3>
+                        <p>Ikkinchi qavatdagi shinam zal. Do'stlar bilan qo'shiq va quvnoq kechalar.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== 6. TADBIRLAR ===== -->
+        <section class="section section--soft">
+            <div class="container">
+                <div class="section__head reveal">
+                    <span class="tag">🎉 Tadbirlar</span>
+                    <h2 class="section__title">Bayramingizni <span>biz bilan</span> nishonlang</h2>
+                </div>
+                <div class="events">
+                    <article class="event reveal">
+                        <img src="https://images.unsplash.com/photo-1528605248644-14dd04022da1?w=800&q=75&auto=format&fit=crop" alt="Do'stlar bilan bayram dasturxoni" loading="lazy">
+                        <div class="event__body">
+                            <span class="event__label">Maxsus taklif</span>
+                            <h3>Tug'ilgan kun va banketlar</h3>
+                            <p>Tug'ilgan kun egasiga chegirma, bezak va tort bo'yicha yordam.</p>
+                        </div>
+                    </article>
+                    <article class="event reveal">
+                        <img src="https://images.unsplash.com/photo-1544145945-f90425340c7e?w=800&q=75&auto=format&fit=crop" alt="Rang-barang ichimliklar" loading="lazy">
+                        <div class="event__body">
+                            <span class="event__label">Har juma</span>
+                            <h3>Karaoke kechasi</h3>
+                            <p>Jonli muhit, sevimli qo'shiqlar va maxsus kokteyl menyusi.</p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== 7. AFZALLIKLAR ===== -->
+        <section class="section">
+            <div class="container">
+                <div class="features">
+                    <div class="feature reveal">
+                        <div class="feature__icon">👨‍🍳</div>
+                        <h3>Tajribali oshpazlar</h3>
+                        <p>Uch xil oshxonani mukammal biladigan jamoa.</p>
+                    </div>
+                    <div class="feature reveal">
+                        <div class="feature__icon">🫖</div>
+                        <h3>Yalpizli choy</h3>
+                        <p>Marokashcha an'ana: har bir mehmonga xush kelibsiz choyi.</p>
+                    </div>
+                    <div class="feature reveal">
+                        <div class="feature__icon">🚗</div>
+                        <h3>Bepul avtoturargoh</h3>
+                        <p>Mashinangizni qo'yish uchun joy qidirib ovora bo'lmaysiz.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== 8. GALEREYA ===== -->
+        <section class="section section--white">
+            <div class="container">
+                <div class="section__head reveal">
+                    <span class="tag">📸 Galereya</span>
+                    <h2 class="section__title">Salama <span>lahzalari</span></h2>
+                </div>
+                <div class="gallery reveal">
+                    <img src="https://images.unsplash.com/photo-1533777857889-4be7c70b33f7?w=800&q=75&auto=format&fit=crop" alt="Do'stlar bilan dasturxon" loading="lazy">
+                    <img src="https://images.unsplash.com/photo-1544025162-d76694265947?w=500&q=75&auto=format&fit=crop" alt="Qovurg'a" loading="lazy">
+                    <img src="https://images.unsplash.com/photo-1550966871-3ed3cdb5ed0c?w=500&q=75&auto=format&fit=crop" alt="Mehmonlar" loading="lazy">
+                    <img src="https://images.unsplash.com/photo-1606787366850-de6330128bfc?w=800&q=75&auto=format&fit=crop" alt="Mahsulotlar" loading="lazy">
+                    <img src="https://images.unsplash.com/photo-1424847651672-bf20a4b0982b?w=500&q=75&auto=format&fit=crop" alt="Oshxona" loading="lazy">
+                    <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=500&q=75&auto=format&fit=crop" alt="Shokoladli tort" loading="lazy">
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== 9. CHAQIRUV ===== -->
+        <section class="section">
+            <div class="container">
+                <div class="cta-band reveal">
+                    <div>
+                        <h2>Bugun kechqurun bo'shmisiz?</h2>
+                        <p>Stolni bir daqiqada band qiling. Administratorimiz siz bilan bog'lanib, bronni tasdiqlaydi.</p>
+                    </div>
+                    <div class="cta-band__actions">
+                        <a href="reservation.html" class="btn btn--white">Stol band qilish →</a>
+                        <a href="tel:+998901234567">yoki qo'ng'iroq qiling: +998 90 123 45 67</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- ===== PASTKI QISM ===== -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__grid">
+                <div>
+                    <a href="index.html" class="logo">salama<span>.</span></a>
+                    <p>Markaziy Osiyo, O'rta yer dengizi va Marokash oshxonasi. Toshkent.</p>
+                </div>
+                <div>
+                    <h4>Sahifalar</h4>
+                    <ul class="footer__links">
+                        <li><a href="menu.html">Menyu</a></li>
+                        <li><a href="about.html">Biz haqimizda</a></li>
+                        <li><a href="reservation.html">Stol band qilish</a></li>
+                        <li><a href="contact.html">Aloqa</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Ish vaqti</h4>
+                    <p>Har kuni<br>11:00 — 00:00</p>
+                </div>
+                <div>
+                    <h4>Aloqa</h4>
+                    <p><a href="tel:+998901234567">+998 90 123 45 67</a></p>
+                    <p>Toshkent, Sharof Rashidov ko'chasi</p>
+                </div>
+            </div>
+            <div class="footer__bottom">
+                <span>© 2026 Salama</span>
+                <span>Beta versiya: ma'lumotlar taxminiy</span>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

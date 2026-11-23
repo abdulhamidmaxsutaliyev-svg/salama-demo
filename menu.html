@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="uz" class="no-js">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menyu — Salama</title>
+    <meta name="description" content="Salama menyusi: Markaziy Osiyo, O'rta yer dengizi va Marokash taomlari.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500;1,9..144,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <script src="https://telegram.org/js/telegram-web-app.js"></script>
+</head>
+<body>
+
+    <header class="header" id="header">
+        <div class="container header__inner">
+            <a href="index.html" class="logo">salama<span>.</span></a>
+            <nav class="nav" id="nav">
+                <a href="index.html" class="nav__link">Bosh sahifa</a>
+                <a href="menu.html" class="nav__link active">Menyu</a>
+                <a href="about.html" class="nav__link">Biz haqimizda</a>
+                <a href="contact.html" class="nav__link">Aloqa</a>
+                <a href="reservation.html" class="btn btn--primary btn--sm">Stol band qilish</a>
+            </nav>
+            <button class="burger" id="burger" aria-label="Menyuni ochish" aria-expanded="false">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <section class="page-hero">
+            <div class="container">
+                <p class="breadcrumb"><a href="index.html">Bosh sahifa</a> / Menyu</p>
+                <h1>Bizning menyu</h1>
+                <p>Dashtdan dengizgacha: uch xil oshxonaning eng sara taomlari.</p>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container">
+
+                <!-- Bo'lim tugmalari: JS shularga qarab taomlarni saralaydi -->
+                <div class="filters" id="filters">
+                    <button class="filter-btn active" data-filter="all">🍽 Barchasi</button>
+                    <button class="filter-btn" data-filter="salat">🥗 Salatlar</button>
+                    <button class="filter-btn" data-filter="issiq">🍖 Issiq taomlar</button>
+                    <button class="filter-btn" data-filter="desert">🍰 Desertlar</button>
+                    <button class="filter-btn" data-filter="ichimlik">🍹 Ichimliklar</button>
+                </div>
+
+                <!-- data-category: taom qaysi bo'limga tegishli ekanini bildiradi -->
+                <div class="menu-grid">
+
+                    <!-- ===== Salatlar ===== -->
+                    <article class="dish menu-item" data-category="salat">
+                        <div class="dish__image">
+                            <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=600&q=75&auto=format&fit=crop" alt="Marokash salati" loading="lazy" width="600" height="450">
+                            <span class="dish__badge dish__badge--green">Vegetarian</span>
+                        </div>
+                        <div class="dish__body">
+                            <h3>Marokash salati</h3>
+                            <p>Kuskus, avokado, no'xat, yangi sabzavotlar va ziravorli sous.</p>
+                            <div class="dish__footer"><span class="dish__price">72 000 so'm</span><span class="dish__rating">🇲🇦 Marokash</span></div>
+                        </div>
+                    </article>
+
+                    <article class="dish menu-item" data-category="salat">
+                        <div class="dish__image">
+                            <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=600&q=75&auto=format&fit=crop" alt="Tovuqli bowl salat" loading="lazy" width="600" height="450">
+                        </div>
+                        <div class="dish__body">
+                            <h3>Tovuqli bowl</h3>
+                            <p>Grilda pishirilgan tovuq, guruch, makkajo'xori va rang-barang sabzavotlar.</p>
+                            <div class="dish__footer"><span class="dish__price">78 000 so'm</span><span class="dish__rating">🌿 Yengil</span></div>
+                        </div>
+                    </article>
+
+                    <article class="dish menu-item" data-category="salat">
+                        <div class="dish__image">
+                            <img src="https://images.unsplash.com/photo-1482049016688-2d3e1b311543?w=600&q=75&auto=format&fit=crop" alt="Tuxumli salat" loading="lazy" width="600" height="450">
+                        </div>
+                        <div class="dish__body">
+                            <h3>Nisuaz salati</h3>
+                            <p>Fransuzcha klassika: yarim pishgan tuxum, ko'katlar va avokado.</p>
+                            <div class="dish__footer"><span class="dish__price">69 000 so'm</span><span class="dish__rating">🇫🇷 Fransiya</span></div>
+                        </div>
+                    </article>
+
+                    <!-- ===== Issiq taomlar ===== -->
+                    <article class="dish menu-item" data-category="issiq">
+                        <div class="dish__image">
+                            <img src="https://images.unsplash.com/photo-1600891964092-4316c288032e?w=600&q=75&auto=format&fit=crop" alt="Grilda mol go'shti" loading="lazy" width="600" height="450">
+                            <span class="dish__badge">Xit</span>
+                        </div>
+                        <div class="dish__body">
+                            <h3>Grilda mol go'shti</h3>
+                            <p>Ko'mirda pishirilgan steyk, kartoshka fri va ko'katlar.</p>
+                            <div class="dish__footer"><span class="dish__price">189 000 so'm</span><span class="dish__rating">🔥 Ko'mirda</span></div>
+                        </div>
+                    </article>
+
+                    <article class="dish menu-item" data-category="issiq">
+                        <div class="dish__image">
+                            <img src="https://images.unsplash.com/photo-1544025162-d76694265947?w=600&q=75&auto=format&fit=crop" alt="Qo'zi qovurg'asi" loading="lazy" width="600" height="450">
+                        </div>
+                        <div class="dish__body">
+                            <h3>Qo'zi qovurg'asi</h3>
+                            <p>Ziravorlarda marinadlangan, sekin olovda pishirilgan qovurg'a.</p>
+                            <div class="dish__footer"><span class="dish__price">175 000 so'm</span><span class="dish__rating">🇺🇿 O'zbek</span></div>
+                        </div>
+                    </article>
+
+                    <article class="dish menu-item" data-category="issiq">
+                        <div class="dish__image">
+                            <img src="https://images.unsplash.com/photo-1467003909585-2f8a72700288?w=600&q=75&auto=format&fit=crop" alt="Losos" loading="lazy" width="600" height="450">
+                        </div>
+                        <div class="dish__body">
+                            <h3>Losos, O'rta yer uslubida</h3>
+                            <p>Zaytun moyi, limon va sabzavotlar bilan pishirilgan losos.</p>
+                            <div class="dish__footer"><span class="dish__price">168 000 so'm</span><span class="dish__rating">🇬🇷 O'rta yer</span></div>
+                        </div>
+                    </article>
+
+                    <article class="dish menu-item" data-category="issiq">
+                        <div class="dish__image">
+                            <img src="https://images.unsplash.com/photo-1559847844-5315695dadae?w=600&q=75&auto=format&fit=crop" alt="Krevetkali lag'mon" loading="lazy" width="600" height="450">
+                            <span class="dish__badge">Yangi</span>
+                        </div>
+                        <div class="dish__body">
+                            <h3>Krevetkali lag'mon</h3>
+                            <p>Qo'lda cho'zilgan lag'mon, krevetka va achchiq-shirin sous.</p>
+                            <div class="dish__footer"><span class="dish__price">115 000 so'm</span><span class="dish__rating">🌶 Achchiq</span></div>
+                        </div>
+                    </article>
+
+                    <article class="dish menu-item" data-category="issiq">
+                        <div class="dish__image">
+                            <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=600&q=75&auto=format&fit=crop" alt="Pitsa" loading="lazy" width="600" height="450">
+                        </div>
+                        <div class="dish__body">
+                            <h3>Pitsa "Salama"</h3>
+                            <p>Tandirda pishirilgan yupqa xamir, mol go'shti, pomidor va ko'katlar.</p>
+                            <div class="dish__footer"><span class="dish__price">98 000 so'm</span><span class="dish__rating">🇮🇹 Italiya</span></div>
+                        </div>
+                    </article>
+
+                    <!-- ===== Desertlar ===== -->
+                    <article class="dish menu-item" data-category="desert">
+                        <div class="dish__image">
+                            <img src="https://images.unsplash.com/photo-1571877227200-a0d98ea607e9?w=600&q=75&auto=format&fit=crop" alt="Tiramisu" loading="lazy" width="600" height="450">
+                        </div>
+                        <div class="dish__body">
+                            <h3>Tiramisu</h3>
+                            <p>Maskarpone, espresso va kakao. Italyancha klassika.</p>
+                            <div class="dish__footer"><span class="dish__price">58 000 so'm</span><span class="dish__rating">🇮🇹 Italiya</span></div>
+                        </div>
+                    </article>
+
+                    <article class="dish menu-item" data-category="desert">
+                        <div class="dish__image">
+                            <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=600&q=75&auto=format&fit=crop" alt="Shokoladli tort" loading="lazy" width="600" height="450">
+                        </div>
+                        <div class="dish__body">
+                            <h3>Shokoladli tort</h3>
+                            <p>Uch qavatli shokolad keki, qora shokolad ganashi bilan.</p>
+                            <div class="dish__footer"><span class="dish__price">55 000 so'm</span><span class="dish__rating">🍫 Shirin</span></div>
+                        </div>
+                    </article>
+
+                    <!-- ===== Ichimliklar ===== -->
+                    <article class="dish menu-item" data-category="ichimlik">
+                        <div class="dish__image">
+                            <img src="https://images.unsplash.com/photo-1544145945-f90425340c7e?w=600&q=75&auto=format&fit=crop" alt="Mevali mokteyllar" loading="lazy" width="600" height="450">
+                        </div>
+                        <div class="dish__body">
+                            <h3>Mevali mokteyllar</h3>
+                            <p>Alkogolsiz kokteyllar: mango, marakuyya va laym.</p>
+                            <div class="dish__footer"><span class="dish__price">45 000 so'm</span><span class="dish__rating">🍹 Salqin</span></div>
+                        </div>
+                    </article>
+
+                    <article class="dish menu-item" data-category="ichimlik">
+                        <div class="dish__image">
+                            <img src="https://images.unsplash.com/photo-1556679343-c7306c1976bc?w=600&q=75&auto=format&fit=crop" alt="Yalpizli choy" loading="lazy" width="600" height="450">
+                        </div>
+                        <div class="dish__body">
+                            <h3>Muzli yalpizli choy</h3>
+                            <p>Marokashcha yalpizli choy, limon va muz bilan.</p>
+                            <div class="dish__footer"><span class="dish__price">32 000 so'm</span><span class="dish__rating">🇲🇦 Marokash</span></div>
+                        </div>
+                    </article>
+                </div>
+
+                <p class="note">Narxlar so'mda ko'rsatilgan. Xizmat haqi: 10%. Rasmlar taxminiy.</p>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container">
+                <div class="cta-band reveal">
+                    <div>
+                        <h2>Ta'mini o'zingiz his qiling</h2>
+                        <p>Stolni oldindan band qiling, biz sizni kutamiz.</p>
+                    </div>
+                    <div class="cta-band__actions">
+                        <a href="reservation.html" class="btn btn--white">Stol band qilish →</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__grid">
+                <div>
+                    <a href="index.html" class="logo">salama<span>.</span></a>
+                    <p>Markaziy Osiyo, O'rta yer dengizi va Marokash oshxonasi. Toshkent.</p>
+                </div>
+                <div>
+                    <h4>Sahifalar</h4>
+                    <ul class="footer__links">
+                        <li><a href="menu.html">Menyu</a></li>
+                        <li><a href="about.html">Biz haqimizda</a></li>
+                        <li><a href="reservation.html">Stol band qilish</a></li>
+                        <li><a href="contact.html">Aloqa</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Ish vaqti</h4>
+                    <p>Har kuni<br>11:00 — 00:00</p>
+                </div>
+                <div>
+                    <h4>Aloqa</h4>
+                    <p><a href="tel:+998901234567">+998 90 123 45 67</a></p>
+                    <p>Toshkent, Sharof Rashidov ko'chasi</p>
+                </div>
+            </div>
+            <div class="footer__bottom">
+                <span>© 2026 Salama</span>
+                <span>Beta versiya: ma'lumotlar taxminiy</span>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

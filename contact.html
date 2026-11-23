@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="uz" class="no-js">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aloqa — Salama</title>
+    <meta name="description" content="Salama restorani manzili, telefon raqami va ish vaqti.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500;1,9..144,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <script src="https://telegram.org/js/telegram-web-app.js"></script>
+</head>
+<body>
+
+    <header class="header" id="header">
+        <div class="container header__inner">
+            <a href="index.html" class="logo">salama<span>.</span></a>
+            <nav class="nav" id="nav">
+                <a href="index.html" class="nav__link">Bosh sahifa</a>
+                <a href="menu.html" class="nav__link">Menyu</a>
+                <a href="about.html" class="nav__link">Biz haqimizda</a>
+                <a href="contact.html" class="nav__link active">Aloqa</a>
+                <a href="reservation.html" class="btn btn--primary btn--sm">Stol band qilish</a>
+            </nav>
+            <button class="burger" id="burger" aria-label="Menyuni ochish" aria-expanded="false">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <section class="page-hero">
+            <div class="container">
+                <p class="breadcrumb"><a href="index.html">Bosh sahifa</a> / Aloqa</p>
+                <h1>Biz bilan bog'laning</h1>
+                <p>Savolingiz bormi yoki bayram rejalashtiryapsizmi? Yozing yoki qo'ng'iroq qiling.</p>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container">
+                <div class="info-cards">
+                    <div class="feature reveal">
+                        <div class="feature__icon">📍</div>
+                        <h3>Manzil</h3>
+                        <p>Toshkent sh., Sharof Rashidov ko'chasi</p>
+                    </div>
+                    <div class="feature reveal">
+                        <div class="feature__icon">📞</div>
+                        <h3>Telefon</h3>
+                        <p><a href="tel:+998901234567">+998 90 123 45 67</a><br>
+                        <!-- Bot yaratilgach, # o'rniga https://t.me/BOT_NOMI yozing -->
+                        <a href="#">Telegram bot</a></p>
+                    </div>
+                    <div class="feature reveal">
+                        <div class="feature__icon">🕐</div>
+                        <h3>Ish vaqti</h3>
+                        <p>Har kuni<br>11:00 — 00:00</p>
+                    </div>
+                </div>
+
+                <!-- Google xarita. Manzilni o'zgartirish uchun q= dan keyingi matnni almashtiring -->
+                <iframe
+                    class="map reveal"
+                    src="https://www.google.com/maps?q=Sharof+Rashidov+ko'chasi,+Toshkent&output=embed"
+                    title="Salama xaritada"
+                    loading="lazy"
+                    referrerpolicy="no-referrer-when-downgrade"
+                    allowfullscreen></iframe>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__grid">
+                <div>
+                    <a href="index.html" class="logo">salama<span>.</span></a>
+                    <p>Markaziy Osiyo, O'rta yer dengizi va Marokash oshxonasi. Toshkent.</p>
+                </div>
+                <div>
+                    <h4>Sahifalar</h4>
+                    <ul class="footer__links">
+                        <li><a href="menu.html">Menyu</a></li>
+                        <li><a href="about.html">Biz haqimizda</a></li>
+                        <li><a href="reservation.html">Stol band qilish</a></li>
+                        <li><a href="contact.html">Aloqa</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Ish vaqti</h4>
+                    <p>Har kuni<br>11:00 — 00:00</p>
+                </div>
+                <div>
+                    <h4>Aloqa</h4>
+                    <p><a href="tel:+998901234567">+998 90 123 45 67</a></p>
+                    <p>Toshkent, Sharof Rashidov ko'chasi</p>
+                </div>
+            </div>
+            <div class="footer__bottom">
+                <span>© 2026 Salama</span>
+                <span>Beta versiya: ma'lumotlar taxminiy</span>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

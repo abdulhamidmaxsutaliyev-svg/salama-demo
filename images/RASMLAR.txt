@@ -1,0 +1,9 @@
+Bu papka restoranning o'z rasmlari uchun.
+
+Hozir saytdagi rasmlar bepul Unsplash saytidan havola orqali olinmoqda.
+Haqiqiy suratlar bo'lsa:
+  1. Ularni shu papkaga saqlang (masalan: zal.jpg, steyk.jpg)
+  2. HTML fayldagi src="https://images.unsplash.com/..." ni src="images/zal.jpg" ga almashtiring
+
+Maslahat: rasm hajmi 300-500 KB dan oshmasin, aks holda sayt sekin ochiladi.
+Siqish uchun bepul sayt: squoosh.app

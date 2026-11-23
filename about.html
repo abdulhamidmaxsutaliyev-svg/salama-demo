@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="uz" class="no-js">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Biz haqimizda — Salama</title>
+    <meta name="description" content="Salama restorani: uch xil oshxona, arkali interyer, terrasa va karaoke zal.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500;1,9..144,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <script src="https://telegram.org/js/telegram-web-app.js"></script>
+</head>
+<body>
+
+    <header class="header" id="header">
+        <div class="container header__inner">
+            <a href="index.html" class="logo">salama<span>.</span></a>
+            <nav class="nav" id="nav">
+                <a href="index.html" class="nav__link">Bosh sahifa</a>
+                <a href="menu.html" class="nav__link">Menyu</a>
+                <a href="about.html" class="nav__link active">Biz haqimizda</a>
+                <a href="contact.html" class="nav__link">Aloqa</a>
+                <a href="reservation.html" class="btn btn--primary btn--sm">Stol band qilish</a>
+            </nav>
+            <button class="burger" id="burger" aria-label="Menyuni ochish" aria-expanded="false">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <section class="page-hero">
+            <div class="container">
+                <p class="breadcrumb"><a href="index.html">Bosh sahifa</a> / Biz haqimizda</p>
+                <h1>Biz haqimizda</h1>
+                <p>Dasht, dengiz va sahro: uch xil madaniyat bitta uyda.</p>
+            </div>
+        </section>
+
+        <!-- Hikoya -->
+        <section class="section">
+            <div class="container split">
+                <div class="split__media reveal">
+                    <img class="single-image" src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=800&q=75&auto=format&fit=crop" alt="Restoran zali" loading="lazy">
+                </div>
+                <div class="split__text reveal">
+                    <span class="tag">Bizning hikoya</span>
+                    <h2 class="section__title">Sayohat <span>ostonadan</span> boshlanadi</h2>
+                    <p>Salama'ga kirgan mehmon o'zini bir vaqtning o'zida Buxoro hovlisida, Marrakesh bozorida va O'rta yer dengizi sohilida his qiladi.</p>
+                    <p>Qum rangidagi devorlar, o'ymakor arkalar, mis chiroqlar va sopol naqshlar. Bu yerda choy yalpiz bilan beriladi, suhbatlar esa tun yarmigacha davom etadi.</p>
+                    <ul class="checklist">
+                        <li>Markaziy Osiyo: osh, kabob, qozon taomlari</li>
+                        <li>O'rta yer dengizi: baliq, pasta, yangi salatlar</li>
+                        <li>Marokash: tajin, kuskus, yalpizli choy</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Oshxona -->
+        <section class="section section--white">
+            <div class="container split split--reverse">
+                <div class="split__text reveal">
+                    <span class="tag">👨‍🍳 Oshxona</span>
+                    <h2 class="section__title">Har bir taomda <span>quyosh va tuz</span></h2>
+                    <p>Oshpazlarimiz dengiz shovqini, sahro shamoli va bozor ranglaridan ilhom oladi. Shuning uchun menyuda baliq va go'sht, yangi non va qarsildoq sabzavotlar, xushbo'y ziravorlar va shirinliklar bir oqimda uchrashadi.</p>
+                    <p>Mahsulotlarni har kuni ishonchli fermerlar va bozorlardan olamiz.</p>
+                    <a href="menu.html" class="btn btn--primary">Menyuni ko'rish →</a>
+                </div>
+                <div class="split__media reveal">
+                    <img class="single-image" src="https://images.unsplash.com/photo-1424847651672-bf20a4b0982b?w=800&q=75&auto=format&fit=crop" alt="Oshxonada oshpaz" loading="lazy">
+                </div>
+            </div>
+        </section>
+
+        <!-- Zallar -->
+        <section class="section">
+            <div class="container">
+                <div class="section__head reveal">
+                    <span class="tag">Makon</span>
+                    <h2 class="section__title">Xaritadek <span>bo'lingan</span> makon</h2>
+                </div>
+                <div class="halls">
+                    <article class="hall reveal">
+                        <div class="hall__image">
+                            <img src="https://images.unsplash.com/photo-1600565193348-f74bd3c7ccdf?w=600&q=75&auto=format&fit=crop" alt="Asosiy zal" loading="lazy">
+                            <span class="hall__seats">120 o'rin</span>
+                        </div>
+                        <h3>Asosiy zal</h3>
+                        <p>Keng va yorug', qum va zaytun ranglarida. To'y va korporativlar uchun.</p>
+                    </article>
+                    <article class="hall reveal">
+                        <div class="hall__image">
+                            <img src="https://images.unsplash.com/photo-1559339352-11d035aa65de?w=600&q=75&auto=format&fit=crop" alt="Yozgi terrasa" loading="lazy">
+                            <span class="hall__seats">80 o'rin</span>
+                        </div>
+                        <h3>Yozgi terrasa</h3>
+                        <p>Har bir quyosh nurini va yengil shabadani qadrlaydiganlar uchun.</p>
+                    </article>
+                    <article class="hall reveal">
+                        <div class="hall__image">
+                            <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=600&q=75&auto=format&fit=crop" alt="Karaoke zal" loading="lazy">
+                            <span class="hall__seats">60 o'rin</span>
+                        </div>
+                        <h3>Karaoke zal</h3>
+                        <p>Ikkinchi qavatdagi arkali eshiklar ortidagi alohida musiqa olami.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Qadriyatlar -->
+        <section class="section section--soft">
+            <div class="container">
+                <div class="features">
+                    <div class="feature reveal">
+                        <div class="feature__icon">🥬</div>
+                        <h3>Yangi mahsulot</h3>
+                        <p>Go'sht, baliq va sabzavotlar har kuni yangi keladi.</p>
+                    </div>
+                    <div class="feature reveal">
+                        <div class="feature__icon">🤝</div>
+                        <h3>Rasmiyatchiliksiz</h3>
+                        <p>Bu yerda o'zingizni xuddi uydagidek erkin his qilasiz.</p>
+                    </div>
+                    <div class="feature reveal">
+                        <div class="feature__icon">🎶</div>
+                        <h3>Jonli muhit</h3>
+                        <p>Musiqa, chiroqlar va bayram kayfiyati har kuni.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__grid">
+                <div>
+                    <a href="index.html" class="logo">salama<span>.</span></a>
+                    <p>Markaziy Osiyo, O'rta yer dengizi va Marokash oshxonasi. Toshkent.</p>
+                </div>
+                <div>
+                    <h4>Sahifalar</h4>
+                    <ul class="footer__links">
+                        <li><a href="menu.html">Menyu</a></li>
+                        <li><a href="about.html">Biz haqimizda</a></li>
+                        <li><a href="reservation.html">Stol band qilish</a></li>
+                        <li><a href="contact.html">Aloqa</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Ish vaqti</h4>
+                    <p>Har kuni<br>11:00 — 00:00</p>
+                </div>
+                <div>
+                    <h4>Aloqa</h4>
+                    <p><a href="tel:+998901234567">+998 90 123 45 67</a></p>
+                    <p>Toshkent, Sharof Rashidov ko'chasi</p>
+                </div>
+            </div>
+            <div class="footer__bottom">
+                <span>© 2026 Salama</span>
+                <span>Beta versiya: ma'lumotlar taxminiy</span>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
