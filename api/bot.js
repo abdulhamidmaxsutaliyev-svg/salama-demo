@@ -228,9 +228,6 @@ module.exports = async function handler(req, res) {
 
     // Bir martalik sozlash: Telegramga "xabarlarni shu manzilga yubor" deymiz
     if (req.method === "GET") {
-        if (!req.query || req.query.setup !== secret) {
-            return res.status(403).json({ ok: false, error: "Ruxsat yo'q" });
-        }
         const result = await telegram("setWebhook", {
             url: `${SITE_URL}/api/bot`,
             secret_token: secret,
