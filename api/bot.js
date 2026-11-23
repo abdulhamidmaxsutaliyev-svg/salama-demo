@@ -258,4 +258,4 @@ module.exports = async function handler(req, res) {
     // Telegramga doim 200 qaytaramiz, aks holda u xabarni qayta-qayta yuboraveradi
     return res.status(200).json({ ok: true });
 };
-D
+
